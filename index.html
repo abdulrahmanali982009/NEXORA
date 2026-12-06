@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXORA | مجتمعك الرقمي</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #0b0b12;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      padding: 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #292938;
+    }
+
+    .logo {
+      color: #a78bfa;
+      font-size: 27px;
+      font-weight: bold;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 65px 20px;
+    }
+
+    .hero h1 {
+      font-size: 36px;
+      margin-bottom: 18px;
+    }
+
+    .hero p {
+      color: #aaaabb;
+      line-height: 1.8;
+    }
+
+    .sections {
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+    }
+
+    .card {
+      background: #171724;
+      border: 1px solid #303044;
+      border-radius: 15px;
+      padding: 25px 12px;
+      text-align: center;
+    }
+
+    .card h2 {
+      font-size: 20px;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: #aaaabb;
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    footer {
+      text-align: center;
+      color: #888;
+      padding: 35px 10px;
+    }
+
+    @media (max-width: 400px) {
+      .sections {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">NEXORA</div>
+    <div>مجتمعك الرقمي</div>
+  </header>
+
+  <section class="hero">
+    <h1>مرحباً بك في NEXORA</h1>
+    <p>
+      عالم واحد يجمع المعرفة والترفيه والتكنولوجيا.
+      اكتشف مجتمعك وابدأ رحلتك معنا.
+    </p>
+  </section>
+
+  <section class="sections">
+    <div class="card">
+      <h2>📚 التعليم</h2>
+      <p>دروس وملخصات واختبارات تعليمية.</p>
+    </div>
+
+    <div class="card">
+      <h2>الدين</h2>
+      <p>القرآن والتفسير والأحاديث.</p>
+    </div>
+
+    <div class="card">
+      <h2>🎮 الألعاب</h2>
+      <p>ألعاب ومراجعات وأخبار.</p>
+    </div>
+
+    <div class="card">
+      <h2>💻 التكنولوجيا</h2>
+      <p>البرمجة والذكاء الاصطناعي.</p>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 NEXORA - All Rights Reserved
+  </footer>
+
+</body>
+</html>
